@@ -15,7 +15,9 @@ After graduating with my Associate's Degree, my ultimate goal is becoming a Pene
 
 
 ## Tools
-    
+<div>
+    <img src=https://img.shields.io/badge/WAZUH%20-%20%233595F9" />
+</div>
 
 
 ### Network

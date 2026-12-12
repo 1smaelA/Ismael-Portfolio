@@ -12,7 +12,7 @@ After graduating with my Associate's Degree, my ultimate goal is having a career
 |-----------------------------------------------|----------------------------|
 |Mock Incident Response Protocol | **[View Interactive IRP](Cockroach_IRP/proof-page-1.html)** |
 | AWS Pentest Lab | **[View Interactive Penetration Test Report](labs/pentest-report/proof-page-1.html)**|
-|WAZUH Home Lab | **[View Wazuh Project (In Progress)](https://1smaelA.github.io/Ismael-Portfolio/viewer.html?file=projects/SIEM-Home-Lab.pdf)**|
+|WAZUH Home Lab | **[View Wazuh Project (In Progress)](https://github.io)**|
 
 ## Tools
 <div>

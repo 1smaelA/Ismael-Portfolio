@@ -19,7 +19,7 @@ After graduating with my Associate's Degree, my ultimate goal is having a career
     <img src="https://img.shields.io/badge/WAZUH-%233595F9" />
 </div>
 <div>
-    <img src="https://img.shields.io/badge/MetaSploit-%230000FF" />
+    <img src="https://img.shields.io/badge/MetaSploit-%233595F9" />
 </div>
 
 ### Network

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Document Viewer</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background-color: #0d1117;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+      display: block;
+    }
+    .error-box {
+      color: #c9d1d9;
+      text-align: center;
+      padding-top: 20vh;
+    }
+    a { color: #58a6ff; }
+  </style>
+</head>
+<body>
+  <div id="viewer"></div>
+
+  <script>
+    // 1. Grab the folder/file path from the URL (?file=folder/name.pdf)
+    const params = new URLSearchParams(window.location.search);
+    const filePath = params.get('file');
+    const container = document.getElementById('viewer');
+
+    if (filePath) {
+      // Set the browser tab title to the PDF's filename
+      document.title = filePath.split('/').pop();
+
+      // Build the full absolute URL to the PDF hosted on your GitHub Pages
+      const fullPdfUrl = new URL(filePath, window.location.href).href;
+
+      // Load the PDF inside Mozilla's interactive PDF.js web viewer
+      const pdfJsViewer = `https://github.io{encodeURIComponent(fullPdfUrl)}`;
+
+      container.innerHTML = `<iframe src="${pdfJsViewer}" title="Interactive PDF Reader"></iframe>`;
+    } else {
+      container.innerHTML = `
+        <div class="error-box">
+          <h2>No Document Selected</h2>
+          <p>Add <code>?file=folder-name/your-file.pdf</code> to the end of the URL.</p>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>

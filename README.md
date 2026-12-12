@@ -18,7 +18,9 @@ After graduating with my Associate's Degree, my ultimate goal is having a career
 <div>
     <img src="https://img.shields.io/badge/WAZUH-%233595F9" />
 </div>
-
+<div>
+    <img src="https://img.shields.io/badge/MetaSploit-%23FF0000" />
+</div>
 
 ### Network
 <div>
@@ -33,3 +35,4 @@ After graduating with my Associate's Degree, my ultimate goal is having a career
 ## Projects
 - AWS sandbox Penetration test
 - Mock Incident Response Protocol
+- WAZUH Home Practice 
